@@ -2,21 +2,11 @@
 
 > AI that does real work.
 
-Point Dume Consulting builds AI that does real work: account targeting from public records, agents that each run one repeating job, an AI operating layer across a company's systems, and private AI that answers from a company's own documents. Based in Los Angeles.
+Point Dume Consulting builds AI that does real work: account targeting, inference research, agents, an AI operating layer and local AI. Los Angeles.
 
-- [Account targeting](https://pointdumeconsulting.com/account-targeting/)
-- [Programmatic agents](https://pointdumeconsulting.com/programmatic-agents/)
-- [AI operating layer](https://pointdumeconsulting.com/ai-operating-layer/)
-- [Private AI](https://pointdumeconsulting.com/private-ai/)
-- [Work](https://pointdumeconsulting.com/work/)
-- [Off-market seller screen](https://pointdumeconsulting.com/work/off-market-seller-screen/)
-- [Acquisition-target scoring](https://pointdumeconsulting.com/work/acquisition-target-scoring/)
-- [Sales signal engine](https://pointdumeconsulting.com/work/sales-signal-engine/)
+- [Point Dume Consulting](https://pointdumeconsulting.com/)
 - [Answers](https://pointdumeconsulting.com/answers/)
 - [How to build an AI brain for your company](https://pointdumeconsulting.com/answers/how-to-build-an-ai-brain-for-your-company/)
 - [Who can help set up AI for my business?](https://pointdumeconsulting.com/answers/who-can-help-set-up-ai-for-my-business/)
 - [How do I get AI help for my sales team?](https://pointdumeconsulting.com/answers/ai-help-for-a-sales-team/)
 - [Finding property owners who may sell before they list](https://pointdumeconsulting.com/answers/find-commercial-property-owners-who-may-sell/)
-- [About](https://pointdumeconsulting.com/about/)
-- [Contact](https://pointdumeconsulting.com/contact/)
-- [FAQ](https://pointdumeconsulting.com/faq/)

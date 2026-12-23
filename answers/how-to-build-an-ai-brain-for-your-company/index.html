@@ -23,7 +23,7 @@
 </head>
 <body>
 <div id="site">
-<header class="top"><a class="brand" href="/#site"><img src="/favicon-32.png" alt="" width="24" height="24">Point Dume Consulting</a><nav><a href="/work/">Work</a><a href="/account-targeting/">Targeting</a><a href="/programmatic-agents/">Agents</a><a href="/ai-operating-layer/">Operating layer</a><a href="/private-ai/">Private AI</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="play" href="/" data-play>&#9654; Play</a></nav></header>
+<header class="top"><a class="brand" href="/#site"><img src="/favicon-32.png" alt="" width="24" height="24">Point Dume Consulting</a><nav><a href="/#site">What we do</a><a href="/answers/" aria-current="page">Answers</a><a href="mailto:alex@pointdumeconsulting.com">Contact</a><a class="play" href="/" data-play>&#9654; Play</a></nav></header>
 <main>
 <p class="crumbs"><a href="/answers/">&larr; Answers</a></p>
 <h1>How do I build an AI brain for my company without exposing client files?</h1>
@@ -32,15 +32,15 @@
 <p>It’s a system that reads your company’s own files (shared drives, email, call notes, old proposals) and answers questions in plain English. Someone asks “What did we tell this client last year?” and gets an answer with the file and page it came from.</p>
 <p>Two things separate it from pasting documents into a public chat window. The documents stay somewhere you control, and the system knows who is asking.</p>
 <h2>The five rules</h2>
-<ol class="steps"><li><strong>Use the permissions you already have.</strong> Access follows the folder rights already set in SharePoint or Google Drive. If someone can’t open a file today, the AI shouldn’t quote it to them. A second permission system is how leaks happen, because nobody maintains it.</li><li><strong>Keep sensitive files out entirely.</strong> Fund documents, investor records, tax files. Exclude them by folder or label at the point where documents are loaded. Asking the model to be careful with them is not a control.</li><li><strong>Require a source for every answer.</strong> Each answer points to the file and page. An answer with no source gets rejected. Anyone can check an answer by opening the file.</li><li><strong>Keep one approved copy of each shared prompt.</strong> Give it a named owner. Otherwise you end up with six versions and no way to tell which is current.</li><li><strong>Cap the cost of every run.</strong> A loop that misreads a folder can run up a large bill before anyone notices.</li></ol>
+<ol class="steps"><li><strong>Use the permissions you already have.</strong> Access follows the folder rights already set in SharePoint or Google Drive. If someone can’t open a file today, the AI shouldn’t quote it to them. Don’t add a second permission system. It has to be maintained by hand, and a missed change can expose a file.</li><li><strong>Keep sensitive files out entirely.</strong> Fund documents, investor records, tax files. Exclude them by folder or label at the point where documents are loaded.</li><li><strong>Require a source for every answer.</strong> Each answer points to the file and page. An answer with no source gets rejected. Anyone can check an answer by opening the file.</li><li><strong>Keep one approved copy of each shared prompt.</strong> Give it a named owner. Otherwise you end up with six versions and no way to tell which is current.</li><li><strong>Cap the cost of every run.</strong> A loop that misreads a folder can run up a large bill before anyone notices.</li></ol>
 <h2>Where to start</h2>
 <p>Pick one team and one shared folder. Write ten questions that team really asks. Load only that folder, and check every answer against its file.</p>
 <p>The first problem is usually the files. Old versions sit next to new ones and the system quotes the old one. Fix the files and the permissions, then widen the scope.</p>
 <h2>What it won’t do</h2>
-<p>It doesn’t make decisions and it won’t fix messy file names. It’s only as good as the documents it can read.</p>
-<p>More on how we build this: <a href="/private-ai/">Private AI</a></p>
+<p>It doesn’t make decisions and it won’t fix messy file names.</p>
+<p>More on what we do: <a href="/#site">Local AI</a></p>
 </main>
-<footer><p class="reach"><a href="mailto:alex@pointdumeconsulting.com">alex@pointdumeconsulting.com</a></p><p>Point Dume Consulting LLC &middot; Los Angeles, California</p><p><a href="/answers/">Answers</a> &middot; <a href="/faq/">FAQ</a> &middot; <a href="https://www.linkedin.com/company/point-dume-consulting">LinkedIn</a> &middot; <a href="/privacy/">Privacy</a></p></footer>
+<footer><p class="reach"><a href="mailto:alex@pointdumeconsulting.com">alex@pointdumeconsulting.com</a></p><p>Point Dume Consulting LLC &middot; Los Angeles, California</p><p><a href="/answers/">Answers</a> &middot; <a href="https://www.linkedin.com/company/point-dume-consulting">LinkedIn</a> &middot; <a href="/privacy/">Privacy</a></p></footer>
 </div>
 </body>
 </html>
